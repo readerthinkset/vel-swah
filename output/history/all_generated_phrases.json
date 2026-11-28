@@ -26718,7 +26718,28 @@
       "transliteration": "Chagua njia ndefu, kama inasaidia.",
       "category": "Wisdom",
       "generated_at": "2026-11-28T16:49:09.028559"
+    },
+    {
+      "english": "The elephant drinks water, then moves on.",
+      "swahili": "Ndovu anakunywa maji, kisha anaendelea.",
+      "transliteration": "Ndovu anakunywa maji, kisha anaendelea.",
+      "category": "Animals",
+      "generated_at": "2026-11-28T22:30:09.654499"
+    },
+    {
+      "english": "The monkey grabs a banana, laughing.",
+      "swahili": "Nyani anashika ndizi, anacheka.",
+      "transliteration": "Nyani anashika ndizi, anacheka.",
+      "category": "Animals",
+      "generated_at": "2026-11-28T22:30:09.654513"
+    },
+    {
+      "english": "The giraffe bends low to drink.",
+      "swahili": "Twiga anainama chini kunywa.",
+      "transliteration": "Twiga anainama chini kunywa.",
+      "category": "Animals",
+      "generated_at": "2026-11-28T22:30:09.654514"
     }
   ],
-  "last_updated": "2026-11-28T16:49:09.028561"
+  "last_updated": "2026-11-28T22:30:09.654517"
 }
