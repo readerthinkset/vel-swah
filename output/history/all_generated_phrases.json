@@ -26760,7 +26760,28 @@
       "transliteration": "Hii sahani inanuka vizuri sana leo.",
       "category": "Restaurant",
       "generated_at": "2026-11-29T07:14:41.657061"
+    },
+    {
+      "english": "This shirt fits me just right.",
+      "swahili": "Shati hii inanifaa kikamilifu.",
+      "transliteration": "Shati hii inanifaa kikamilifu.",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T16:55:05.971402"
+    },
+    {
+      "english": "Those sandals are comfy for walking.",
+      "swahili": "Viatu hivi vya wazi vina raha kwa kutembea.",
+      "transliteration": "Viatu hivi vya wazi vina raha kwa kutembea.",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T16:55:05.971415"
+    },
+    {
+      "english": "That dress looks great on you.",
+      "swahili": "Vazi lile linaonekana vizuri kwako.",
+      "transliteration": "Vazi lile linaonekana vizuri kwako.",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T16:55:05.971417"
     }
   ],
-  "last_updated": "2026-11-29T07:14:41.657062"
+  "last_updated": "2026-11-29T16:55:05.971419"
 }
