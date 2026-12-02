@@ -26928,7 +26928,28 @@
       "transliteration": "Umeshafanyia sasisho simu yako?",
       "category": "Technology",
       "generated_at": "2026-12-02T13:51:55.135804"
+    },
+    {
+      "english": "Rain taps the roof, then eases.",
+      "swahili": "Mvua inapiga paa, kisha inapungua.",
+      "transliteration": "Mvua inapiga paa, kisha inapungua.",
+      "category": "Nature",
+      "generated_at": "2026-12-02T21:33:36.438542"
+    },
+    {
+      "english": "The lake is calm today, for once.",
+      "swahili": "Ziwa leo ni tulivu, kwa mara moja.",
+      "transliteration": "Ziwa leo ni tulivu, kwa mara moja.",
+      "category": "Nature",
+      "generated_at": "2026-12-02T21:33:36.438556"
+    },
+    {
+      "english": "Birds wake up early, around the homestead.",
+      "swahili": "Ndege huamka mapema, karibu na makazi.",
+      "transliteration": "Ndege huamka mapema, karibu na makazi.",
+      "category": "Nature",
+      "generated_at": "2026-12-02T21:33:36.438557"
     }
   ],
-  "last_updated": "2026-12-02T13:51:55.135805"
+  "last_updated": "2026-12-02T21:33:36.438558"
 }
