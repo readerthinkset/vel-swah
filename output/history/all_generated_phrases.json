@@ -26907,7 +26907,28 @@
       "transliteration": "Ki-la ni-ki-kuo-na, mo-yo wa-ngu u-na-che-ka.",
       "category": "Love",
       "generated_at": "2026-12-02T05:48:03.983418"
+    },
+    {
+      "english": "Let me check your internet connection.",
+      "swahili": "Niaangalie muunganisho wa intaneti.",
+      "transliteration": "Niaangalie muunganisho wa intaneti.",
+      "category": "Technology",
+      "generated_at": "2026-12-02T13:51:55.135788"
+    },
+    {
+      "english": "Please restart the app for me.",
+      "swahili": "Tafadhali anza upya app.",
+      "transliteration": "Tafadhali anza upya app.",
+      "category": "Technology",
+      "generated_at": "2026-12-02T13:51:55.135802"
+    },
+    {
+      "english": "Did you update your phone already?",
+      "swahili": "Umeshafanyia sasisho simu yako?",
+      "transliteration": "Umeshafanyia sasisho simu yako?",
+      "category": "Technology",
+      "generated_at": "2026-12-02T13:51:55.135804"
     }
   ],
-  "last_updated": "2026-12-02T05:48:03.983419"
+  "last_updated": "2026-12-02T13:51:55.135805"
 }
