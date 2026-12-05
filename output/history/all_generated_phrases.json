@@ -27075,7 +27075,28 @@
       "transliteration": "Hata mambo madogo yananiweka tabasamu.",
       "category": "Joy",
       "generated_at": "2026-12-05T07:35:06.432038"
+    },
+    {
+      "english": "Thank you for your help today.",
+      "swahili": "Asante kwa kunisaidia leo.",
+      "transliteration": "Asante kwa kunisaidia leo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T17:06:00.950490"
+    },
+    {
+      "english": "I really appreciate your time.",
+      "swahili": "Naithamini sana muda wako.",
+      "transliteration": "Naithamini sana muda wako.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T17:06:00.950504"
+    },
+    {
+      "english": "Thank you, you made my day.",
+      "swahili": "Asante, umenifanya siku yangu iwe nzuri.",
+      "transliteration": "Asante, umenifanya siku yangu iwe nzuri.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T17:06:00.950506"
     }
   ],
-  "last_updated": "2026-12-05T07:35:06.432040"
+  "last_updated": "2026-12-05T17:06:00.950507"
 }
