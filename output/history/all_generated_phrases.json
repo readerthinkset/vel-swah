@@ -27096,7 +27096,28 @@
       "transliteration": "Asante, umenifanya siku yangu iwe nzuri.",
       "category": "Gratitude",
       "generated_at": "2026-12-05T17:06:00.950506"
+    },
+    {
+      "english": "Where can I buy a SIM card?",
+      "swahili": "Ninaweza kununua SIM card wapi?",
+      "transliteration": "Ninaweza kununua SIM kadi wapi?",
+      "category": "Travel",
+      "generated_at": "2026-12-05T22:42:20.796328"
+    },
+    {
+      "english": "Is there Wi-Fi here, please?",
+      "swahili": "Kuna Wi-Fi hapa, tafadhali?",
+      "transliteration": "Kuna Wi-Fi hapa, tafadhali?",
+      "category": "Travel",
+      "generated_at": "2026-12-05T22:42:20.796343"
+    },
+    {
+      "english": "How do I get to the beach?",
+      "swahili": "Ninafika vipi ufukweni?",
+      "transliteration": "Ninafika vipi ufukweni?",
+      "category": "Travel",
+      "generated_at": "2026-12-05T22:42:20.796344"
     }
   ],
-  "last_updated": "2026-12-05T17:06:00.950507"
+  "last_updated": "2026-12-05T22:42:20.796345"
 }
