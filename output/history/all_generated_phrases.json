@@ -27138,7 +27138,28 @@
       "transliteration": "Likizo njema, punguza mwendo kidogo.",
       "category": "Holidays",
       "generated_at": "2026-12-06T07:22:33.901515"
+    },
+    {
+      "english": "Today, I speak a little more.",
+      "swahili": "Leo naongea kidogo zaidi.",
+      "transliteration": "Leo naongea kidogo zaidi.",
+      "category": "Success",
+      "generated_at": "2026-12-06T17:01:11.435768"
+    },
+    {
+      "english": "Say it slowly, then keep going.",
+      "swahili": "Sema polepole, halafu endelea.",
+      "transliteration": "Sema polepole, halafu endelea.",
+      "category": "Success",
+      "generated_at": "2026-12-06T17:01:11.435780"
+    },
+    {
+      "english": "I learn faster by trying again.",
+      "swahili": "Ninajifunza haraka nikijaribu tena.",
+      "transliteration": "Ninajifunza haraka nikijaribu tena.",
+      "category": "Success",
+      "generated_at": "2026-12-06T17:01:11.435782"
     }
   ],
-  "last_updated": "2026-12-06T07:22:33.901517"
+  "last_updated": "2026-12-06T17:01:11.435784"
 }
