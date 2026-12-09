@@ -27306,7 +27306,28 @@
       "transliteration": "Miguu yangu haiishii.",
       "category": "Strength",
       "generated_at": "2026-12-09T01:51:56.935564"
+    },
+    {
+      "english": "Karibu, karibu sana, rafiki yangu.",
+      "swahili": "Karibu, karibu sana, rafiki yangu.",
+      "transliteration": "Ka-ru-bu, ka-ru-bu sa-na, ra-fi-ki yan-gu.",
+      "category": "Greetings",
+      "generated_at": "2026-12-09T11:09:39.991238"
+    },
+    {
+      "english": "Habari yako leo? Nipo karibu.",
+      "swahili": "Habari yako leo? Nipo karibu.",
+      "transliteration": "Ha-ba-ri ya-ko le-o? Ni-po ka-ru-bu.",
+      "category": "Greetings",
+      "generated_at": "2026-12-09T11:09:39.991251"
+    },
+    {
+      "english": "Njoo, tufanye leo iwe njema.",
+      "swahili": "Njoo, tufanye leo iwe njema.",
+      "transliteration": "Njo-o, tu-fa-nye le-o iwe nje-ma.",
+      "category": "Greetings",
+      "generated_at": "2026-12-09T11:09:39.991252"
     }
   ],
-  "last_updated": "2026-12-09T01:51:56.935566"
+  "last_updated": "2026-12-09T11:09:39.991256"
 }
