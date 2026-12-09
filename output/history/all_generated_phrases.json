@@ -27327,7 +27327,28 @@
       "transliteration": "Njo-o, tu-fa-nye le-o iwe nje-ma.",
       "category": "Greetings",
       "generated_at": "2026-12-09T11:09:39.991252"
+    },
+    {
+      "english": "Please help me, I got lost.",
+      "swahili": "Tafadhali, naomba msaada, nimechanganyikiwa.",
+      "transliteration": "Tafadhali, naomba msaada, nimechanganyikiwa.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-09T23:24:04.191449"
+    },
+    {
+      "english": "How are you feeling today, really?",
+      "swahili": "Uko vipi leo, kweli?",
+      "transliteration": "Uko vipi leo, kweli?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-09T23:24:04.191463"
+    },
+    {
+      "english": "Do you speak Swahili a bit?",
+      "swahili": "Unazungumza Kiswahili kidogo?",
+      "transliteration": "Unazungumza Kiswahili kidogo?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-09T23:24:04.191465"
     }
   ],
-  "last_updated": "2026-12-09T11:09:39.991256"
+  "last_updated": "2026-12-09T23:24:04.191467"
 }
