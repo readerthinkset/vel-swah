@@ -27348,7 +27348,28 @@
       "transliteration": "Unazungumza Kiswahili kidogo?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-09T23:24:04.191465"
+    },
+    {
+      "english": "My coat keeps me warm outside.",
+      "swahili": "Kanzu yangu inanipa joto nje.",
+      "transliteration": "Kanzu yangu inipa joto nje",
+      "category": "Clothes",
+      "generated_at": "2026-12-10T06:16:10.444801"
+    },
+    {
+      "english": "This scarf looks nice with my outfit.",
+      "swahili": "Kigoda hiki kinaonekana vizuri na mavazi yangu.",
+      "transliteration": "Kigoda hiki kinaonekana vizuri na mavazi yangu",
+      "category": "Clothes",
+      "generated_at": "2026-12-10T06:16:10.444819"
+    },
+    {
+      "english": "Your shirt suits you really well.",
+      "swahili": "Shati yako kinakupendeza sana.",
+      "transliteration": "Shati yako kunakupendeza sana",
+      "category": "Clothes",
+      "generated_at": "2026-12-10T06:16:10.444821"
     }
   ],
-  "last_updated": "2026-12-09T23:24:04.191467"
+  "last_updated": "2026-12-10T06:16:10.444824"
 }
