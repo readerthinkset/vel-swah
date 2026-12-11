@@ -27411,7 +27411,28 @@
       "transliteration": "Endelea na mpigo ule ule, sawa?",
       "category": "Music",
       "generated_at": "2026-12-11T01:28:08.534431"
+    },
+    {
+      "english": "One person, coming right now.",
+      "swahili": "Mtu mmoja, anaingia sasa hivi.",
+      "transliteration": "Mtu mmoja, anaingia sasa hivi.",
+      "category": "Numbers",
+      "generated_at": "2026-12-11T08:03:46.895353"
+    },
+    {
+      "english": "Two cups, for our guests please.",
+      "swahili": "Vikombe viwili, kwa wageni wetu tafadhali.",
+      "transliteration": "Vikombe viwili, kwa wageni wetu tafadhali.",
+      "category": "Numbers",
+      "generated_at": "2026-12-11T08:03:46.895365"
+    },
+    {
+      "english": "Three questions, then we start.",
+      "swahili": "Maswali matatu, halafu tuanze.",
+      "transliteration": "Maswali matatu, halafu tuanze.",
+      "category": "Numbers",
+      "generated_at": "2026-12-11T08:03:46.895367"
     }
   ],
-  "last_updated": "2026-12-11T01:28:08.534433"
+  "last_updated": "2026-12-11T08:03:46.895369"
 }
