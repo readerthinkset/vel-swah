@@ -27432,7 +27432,28 @@
       "transliteration": "Maswali matatu, halafu tuanze.",
       "category": "Numbers",
       "generated_at": "2026-12-11T08:03:46.895367"
+    },
+    {
+      "english": "That color is as bright as mango.",
+      "swahili": "Rangi hiyo ni kama mango angavu.",
+      "transliteration": "Rangi hiyo ni kama mango angavu.",
+      "category": "Colors",
+      "generated_at": "2026-12-11T14:57:02.861522"
+    },
+    {
+      "english": "This teal feels calm, and easy today.",
+      "swahili": "Teal hii inatuliza, na inanifurahisha leo.",
+      "transliteration": "Teal hii inatuliza, na inanifurahisha leo.",
+      "category": "Colors",
+      "generated_at": "2026-12-11T14:57:02.861540"
+    },
+    {
+      "english": "That purple looks classy, not too loud.",
+      "swahili": "Zambarau hiyo inaonekana kifahari, si ya kelele.",
+      "transliteration": "Zambarau hiyo inaonekana kifahari, si ya kelele.",
+      "category": "Colors",
+      "generated_at": "2026-12-11T14:57:02.861542"
     }
   ],
-  "last_updated": "2026-12-11T08:03:46.895369"
+  "last_updated": "2026-12-11T14:57:02.861545"
 }
