@@ -27495,7 +27495,28 @@
       "transliteration": "Hamisha taratibu, mwili utulie.",
       "category": "Balance",
       "generated_at": "2026-12-12T08:13:19.970349"
+    },
+    {
+      "english": "Can you send the documents today?",
+      "swahili": "Tafadhali, tuma hati hizo leo.",
+      "transliteration": "Tafadhali, tuma hati hizo leo.",
+      "category": "Work",
+      "generated_at": "2026-12-12T14:43:44.324276"
+    },
+    {
+      "english": "I’ll look into it after lunch.",
+      "swahili": "Nitaangalia baada ya chakula cha mchana.",
+      "transliteration": "Nitaangalia baada ya chakula cha mchana.",
+      "category": "Work",
+      "generated_at": "2026-12-12T14:43:44.324293"
+    },
+    {
+      "english": "Please keep me in the loop.",
+      "swahili": "Tafadhali, niwekee taarifa kadri inavyokwenda.",
+      "transliteration": "Tafadhali, niwekee taarifa kadri inavyokwenda.",
+      "category": "Work",
+      "generated_at": "2026-12-12T14:43:44.324295"
     }
   ],
-  "last_updated": "2026-12-12T08:13:19.970351"
+  "last_updated": "2026-12-12T14:43:44.324296"
 }
