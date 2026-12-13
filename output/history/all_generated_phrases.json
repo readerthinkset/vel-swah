@@ -27558,7 +27558,28 @@
       "transliteration": "Nenda mbele, hata ukiwa na woga.",
       "category": "Courage",
       "generated_at": "2026-12-13T06:25:04.701730"
+    },
+    {
+      "english": "Drink water, keep your body steady.",
+      "swahili": "Kunywa maji, mwili uwe sawa.",
+      "transliteration": "KuNYwa MAji, MWILI uwe SAWA",
+      "category": "Health",
+      "generated_at": "2026-12-13T13:17:12.368732"
+    },
+    {
+      "english": "Eat something light, ease your stomach.",
+      "swahili": "Kula kitu chepesi, tumbo litulie.",
+      "transliteration": "KuLA KItu chePESi, TOMbo liTuLIE",
+      "category": "Health",
+      "generated_at": "2026-12-13T13:17:12.368748"
+    },
+    {
+      "english": "Don’t skip meals, stay strong.",
+      "swahili": "Usikose kula, uendelee kuwa na nguvu.",
+      "transliteration": "Usikose kuLA, uenDELEE kua na NGUVu",
+      "category": "Health",
+      "generated_at": "2026-12-13T13:17:12.368750"
     }
   ],
-  "last_updated": "2026-12-13T06:25:04.701732"
+  "last_updated": "2026-12-13T13:17:12.368752"
 }
