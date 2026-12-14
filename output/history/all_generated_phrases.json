@@ -27600,7 +27600,28 @@
       "transliteration": "Unaweza kuniwekea maharage zaidi?",
       "category": "Food",
       "generated_at": "2026-12-13T23:44:48.442469"
+    },
+    {
+      "english": "The sun warms the rocks gently.",
+      "swahili": "Jua linapasha mawe joto taratibu.",
+      "transliteration": "Jua linapasha mawe joto taratibu.",
+      "category": "Nature",
+      "generated_at": "2026-12-14T06:24:27.092189"
+    },
+    {
+      "english": "Clouds gather, then move on.",
+      "swahili": "Mawingu yanakusanyika, halafu yanaendelea.",
+      "transliteration": "Mawingu yanakusanyika, halafu yanaendelea.",
+      "category": "Nature",
+      "generated_at": "2026-12-14T06:24:27.092202"
+    },
+    {
+      "english": "The river runs clear, all day.",
+      "swahili": "Mto unaenda maji safi, siku nzima.",
+      "transliteration": "Mto unaenda maji safi, siku nzima.",
+      "category": "Nature",
+      "generated_at": "2026-12-14T06:24:27.092204"
     }
   ],
-  "last_updated": "2026-12-13T23:44:48.442471"
+  "last_updated": "2026-12-14T06:24:27.092207"
 }
