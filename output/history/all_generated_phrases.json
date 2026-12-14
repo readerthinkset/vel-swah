@@ -27621,7 +27621,28 @@
       "transliteration": "Mto unaenda maji safi, siku nzima.",
       "category": "Nature",
       "generated_at": "2026-12-14T06:24:27.092204"
+    },
+    {
+      "english": "Asante, umenipa moyo leo.",
+      "swahili": "Asante, umenipa moyo leo.",
+      "transliteration": "A-san-te, u-me-nyi-pa mo-yo le-o.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T13:55:51.826198"
+    },
+    {
+      "english": "Na shukuru kwa msaada wako, kweli.",
+      "swahili": "Na shukuru kwa msaada wako, kweli.",
+      "transliteration": "Na shu-ku-ru kwa msa-a-da wa-ko, kwe-li.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T13:55:51.826212"
+    },
+    {
+      "english": "Leo hii, nafurahi sana msaada wako.",
+      "swahili": "Leo hii, nafurahi sana msaada wako.",
+      "transliteration": "Le-o hi-i, na-fu-ra-hi sa-na msa-a-da wa-ko.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T13:55:51.826213"
     }
   ],
-  "last_updated": "2026-12-14T06:24:27.092207"
+  "last_updated": "2026-12-14T13:55:51.826215"
 }
