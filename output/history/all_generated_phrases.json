@@ -27642,7 +27642,28 @@
       "transliteration": "Le-o hi-i, na-fu-ra-hi sa-na msa-a-da wa-ko.",
       "category": "Gratitude",
       "generated_at": "2026-12-14T13:55:51.826213"
+    },
+    {
+      "english": "This looks delicious, what do you recommend?",
+      "swahili": "Hii inaonekana tamu, unapendekeza nini?",
+      "transliteration": "Hii inaonekana tamu, unapon dekeza nini?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-15T04:58:10.430669"
+    },
+    {
+      "english": "Could we get menus, please?",
+      "swahili": "Tunaweza kupata menyu, tafadhali?",
+      "transliteration": "Tunaweza kupata menyu, tafadhali?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-15T04:58:10.430682"
+    },
+    {
+      "english": "I’d like to order now.",
+      "swahili": "Ningependa kuagiza sasa.",
+      "transliteration": "Ningependa kuagiza sasa.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-15T04:58:10.430684"
     }
   ],
-  "last_updated": "2026-12-14T13:55:51.826215"
+  "last_updated": "2026-12-15T04:58:10.430686"
 }
