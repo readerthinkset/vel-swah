@@ -27768,7 +27768,28 @@
       "transliteration": "Ninaelekea sasa hivi.",
       "category": "Common Expressions",
       "generated_at": "2026-12-16T11:43:11.596810"
+    },
+    {
+      "english": "Start small, but keep going today.",
+      "swahili": "Anza kidogo, lakini endelea leo.",
+      "transliteration": "An-za ki-di-go, la-ki-ni en-de-lea le-o.",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T18:53:10.868644"
+    },
+    {
+      "english": "You’re learning, so don’t rush.",
+      "swahili": "Unafunzi, kwa hiyo usikimbilie.",
+      "transliteration": "U-na-fu-nzi, kwa hi-yo u-si-ki-mbi-lie.",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T18:53:10.868658"
+    },
+    {
+      "english": "Say it again, it gets easier.",
+      "swahili": "Sema tena, inakuwa rahisi.",
+      "transliteration": "Se-ma te-na, i-na-ku-wa ra-hi-si.",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T18:53:10.868659"
     }
   ],
-  "last_updated": "2026-12-16T11:43:11.596812"
+  "last_updated": "2026-12-16T18:53:10.868661"
 }
