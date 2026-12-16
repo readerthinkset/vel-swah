@@ -27705,7 +27705,28 @@
       "transliteration": "Se-ma kwa u-ra-hi-si, u-si-ja-li.",
       "category": "Success",
       "generated_at": "2026-12-15T19:31:08.727011"
+    },
+    {
+      "english": "Where can I get a taxi quickly?",
+      "swahili": "Ninaweza kupata teksi wapi haraka?",
+      "transliteration": "Ninaweza kupata teksi wapi haraka?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T03:40:50.868733"
+    },
+    {
+      "english": "How do I get to the center?",
+      "swahili": "Ninafika vipi katikati ya mji?",
+      "transliteration": "Ninafika vipi katikati ya mji?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T03:40:50.868746"
+    },
+    {
+      "english": "Is it safe to walk here at night?",
+      "swahili": "Ni salama kutembea hapa usiku?",
+      "transliteration": "Ni salama kutembea hapa usiku?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T03:40:50.868747"
     }
   ],
-  "last_updated": "2026-12-15T19:31:08.727013"
+  "last_updated": "2026-12-16T03:40:50.868749"
 }
