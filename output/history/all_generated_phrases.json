@@ -27747,7 +27747,28 @@
       "transliteration": "Nikikuona, moyo wangu hujaa furaha.",
       "category": "Love",
       "generated_at": "2026-12-16T07:42:40.345207"
+    },
+    {
+      "english": "How much does this cost, please?",
+      "swahili": "Hii inagharimu kiasi gani, tafadhali?",
+      "transliteration": "Hii inagharimu kiasi gani, tafadhali?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T11:43:11.596791"
+    },
+    {
+      "english": "Can I pay by card?",
+      "swahili": "Naweza kulipa kwa kadi?",
+      "transliteration": "Naweza kulipa kwa kadi?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T11:43:11.596809"
+    },
+    {
+      "english": "I'm on my way now.",
+      "swahili": "Ninaelekea sasa hivi.",
+      "transliteration": "Ninaelekea sasa hivi.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T11:43:11.596810"
     }
   ],
-  "last_updated": "2026-12-16T07:42:40.345209"
+  "last_updated": "2026-12-16T11:43:11.596812"
 }
