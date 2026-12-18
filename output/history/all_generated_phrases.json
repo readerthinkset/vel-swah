@@ -27873,7 +27873,28 @@
       "transliteration": "Na-shu-gu-li-a, siku kwa siku.",
       "category": "Strength",
       "generated_at": "2026-12-17T20:33:28.553169"
+    },
+    {
+      "english": "Be kind, hata hurt someone.",
+      "swahili": "Tenda kwa fadhili, usidhuru mtu.",
+      "transliteration": "Tenda kwa fadhili, usidhuru mtu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T05:10:04.404553"
+    },
+    {
+      "english": "Pole sana, naumia kusikia hilo.",
+      "swahili": "Pole sana, naumizwa kusikia hilo.",
+      "transliteration": "Pole sana, naumizwa kusikia hilo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T05:10:04.404565"
+    },
+    {
+      "english": "Karibu, usijisikie peke yako.",
+      "swahili": "Karibu, usijisikie peke yako.",
+      "transliteration": "Karibu, usijisikie peke yako.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T05:10:04.404567"
     }
   ],
-  "last_updated": "2026-12-17T20:33:28.553171"
+  "last_updated": "2026-12-18T05:10:04.404570"
 }
