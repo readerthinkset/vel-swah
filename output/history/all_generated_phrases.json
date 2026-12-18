@@ -27915,7 +27915,28 @@
       "transliteration": "Soa, hata kama kwa taratibu.",
       "category": "Positive Life",
       "generated_at": "2026-12-18T14:56:15.525895"
+    },
+    {
+      "english": "I can do this, step by step.",
+      "swahili": "Naweza, hatua kwa hatua.",
+      "transliteration": "Naweza, hatua kwa hatua.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T20:30:39.585324"
+    },
+    {
+      "english": "I’ll speak up, even if it’s tricky.",
+      "swahili": "Nitasema, hata kama ni ngumu.",
+      "transliteration": "Nitasema, hata kama ni ngumu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T20:30:39.585336"
+    },
+    {
+      "english": "It’s okay to pause, then continue.",
+      "swahili": "Ni sawa nikisita, kisha niendelee.",
+      "transliteration": "Ni sawa nikisita, kisha niendelee.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T20:30:39.585338"
     }
   ],
-  "last_updated": "2026-12-18T14:56:15.525896"
+  "last_updated": "2026-12-18T20:30:39.585340"
 }
