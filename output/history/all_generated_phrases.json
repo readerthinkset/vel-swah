@@ -27936,7 +27936,28 @@
       "transliteration": "Ni sawa nikisita, kisha niendelee.",
       "category": "Confidence",
       "generated_at": "2026-12-18T20:30:39.585338"
+    },
+    {
+      "english": "I forgive you, na tuachane sawa.",
+      "swahili": "Nakusamehe, tuendelee sawa.",
+      "transliteration": "Na-kusamehe, tuendelee sawa.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T05:00:07.185488"
+    },
+    {
+      "english": "Wacha hasira, tuongee vizuri sasa.",
+      "swahili": "Acha hasira, tuongee vizuri sasa.",
+      "transliteration": "Acha hasira, tuongee vizuri sasa.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T05:00:07.185505"
+    },
+    {
+      "english": "Sawa, naelewa, siwezi kuendelea kukasirika.",
+      "swahili": "Sawa, naelewa, siwezi kuendelea kukasirika.",
+      "transliteration": "Sawa, na-elewa, siwezi kuendelea kukasirika.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T05:00:07.185507"
     }
   ],
-  "last_updated": "2026-12-18T20:30:39.585340"
+  "last_updated": "2026-12-19T05:00:07.185509"
 }
