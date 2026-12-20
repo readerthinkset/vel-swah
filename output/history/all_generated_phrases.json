@@ -28041,7 +28041,28 @@
       "transliteration": "Makosa yakusaidie upate njia.",
       "category": "Creativity",
       "generated_at": "2026-12-20T14:23:44.846744"
+    },
+    {
+      "english": "The rain is about to start.",
+      "swahili": "Mwanzo wa mvua unakaribia.",
+      "transliteration": "Mwanzo wa mvua unakaribia.",
+      "category": "Weather",
+      "generated_at": "2026-12-20T20:00:04.858700"
+    },
+    {
+      "english": "We should stay indoors for now.",
+      "swahili": "Tukalie ndani kwanza.",
+      "transliteration": "Tukalie ndani kwanza.",
+      "category": "Weather",
+      "generated_at": "2026-12-20T20:00:04.858718"
+    },
+    {
+      "english": "It is drizzling lightly right now.",
+      "swahili": "Kunanyesha kidogo sasa hivi.",
+      "transliteration": "Kunanyesha kidogo sasa hivi.",
+      "category": "Weather",
+      "generated_at": "2026-12-20T20:00:04.858720"
     }
   ],
-  "last_updated": "2026-12-20T14:23:44.846746"
+  "last_updated": "2026-12-20T20:00:04.858722"
 }
