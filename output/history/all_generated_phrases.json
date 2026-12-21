@@ -28104,7 +28104,28 @@
       "transliteration": "Hatua ndogo leo hujenga nguvu.",
       "category": "Perseverance",
       "generated_at": "2026-12-21T17:51:25.637190"
+    },
+    {
+      "english": "We’re on time, don’t worry.",
+      "swahili": "Tuko kwa wakati, usijali.",
+      "transliteration": "Tu-ko kwa-wa-kti, usi-ja-li.",
+      "category": "Time",
+      "generated_at": "2026-12-21T23:00:52.326644"
+    },
+    {
+      "english": "Let’s start soon, please.",
+      "swahili": "Tuanzie mapema, tafadhali.",
+      "transliteration": "Tuan-zie ma-pe-na, ta-fa-dha-li.",
+      "category": "Time",
+      "generated_at": "2026-12-21T23:00:52.326661"
+    },
+    {
+      "english": "I’ll call you in a bit.",
+      "swahili": "Nitakupigia baada ya muda.",
+      "transliteration": "Ni-ta-ku-pi-ya ba-a-da ya mu-da.",
+      "category": "Time",
+      "generated_at": "2026-12-21T23:00:52.326663"
     }
   ],
-  "last_updated": "2026-12-21T17:51:25.637192"
+  "last_updated": "2026-12-21T23:00:52.326665"
 }
