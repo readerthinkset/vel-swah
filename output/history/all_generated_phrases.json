@@ -28167,7 +28167,28 @@
       "transliteration": "U-na-ni-fa-ya ni-je-si-kie ka-ribu ki-la wa- ka-ti.",
       "category": "Friendship",
       "generated_at": "2026-12-22T15:48:25.617190"
+    },
+    {
+      "english": "Thank you for your help today, sincerely.",
+      "swahili": "Asante kwa msaada wako leo, kweli.",
+      "transliteration": "Asante kwa msaada wako leo, kweli.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T21:27:07.451286"
+    },
+    {
+      "english": "I’m grateful you showed up for me.",
+      "swahili": "Na shukuru umetokea kunisaidia.",
+      "transliteration": "Na shukuru umetokea kunisaidia.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T21:27:07.451300"
+    },
+    {
+      "english": "Thanks for being so patient with me.",
+      "swahili": "Asante kwa uvumilivu wako kwangu.",
+      "transliteration": "Asante kwa uvumilivu wako kwangu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T21:27:07.451302"
     }
   ],
-  "last_updated": "2026-12-22T15:48:25.617192"
+  "last_updated": "2026-12-22T21:27:07.451303"
 }
