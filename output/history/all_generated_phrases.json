@@ -28146,7 +28146,28 @@
       "transliteration": "Uki-pokaribia, na-pumua kwa urahisi.",
       "category": "Relationships",
       "generated_at": "2026-12-22T06:38:00.134064"
+    },
+    {
+      "english": "Thank you for checking on me.",
+      "swahili": "Asante kwa kuniangalia.",
+      "transliteration": "A-san-te kwa kui-an-gai-lia.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T15:48:25.617171"
+    },
+    {
+      "english": "I’m lucky to have you as a friend.",
+      "swahili": "Nimebahatika kuwa na rafiki kama wewe.",
+      "transliteration": "Ni-me-ba-ha-ti-ka ku-wa na ra-fi-ki ka-ma we-we.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T15:48:25.617188"
+    },
+    {
+      "english": "You always make me feel welcome.",
+      "swahili": "Unanifanya nijisikie karibu kila wakati.",
+      "transliteration": "U-na-ni-fa-ya ni-je-si-kie ka-ribu ki-la wa- ka-ti.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T15:48:25.617190"
     }
   ],
-  "last_updated": "2026-12-22T06:38:00.134066"
+  "last_updated": "2026-12-22T15:48:25.617192"
 }
