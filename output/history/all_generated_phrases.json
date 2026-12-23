@@ -28209,7 +28209,28 @@
       "transliteration": "Nimejisikia fahari na nafsi yangu.",
       "category": "Feelings",
       "generated_at": "2026-12-23T05:53:21.890100"
+    },
+    {
+      "english": "Inhale through your nose, relax your chest.",
+      "swahili": "Pumua ndani, punguza mkazo kifua.",
+      "transliteration": "Pumua ndani, punguza mkazo kifua.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T15:43:40.328408"
+    },
+    {
+      "english": "Exhale slowly, and loosen your grip.",
+      "swahili": "Pumua nje taratibu, kulegeza mkono.",
+      "transliteration": "Pumua nje taratibu, kulegeza mkono.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T15:43:40.328423"
+    },
+    {
+      "english": "Let your shoulders drop, one by one.",
+      "swahili": "Acha mabega yashuke, polepole tu.",
+      "transliteration": "Acha mabega yashuke, polepole tu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T15:43:40.328424"
     }
   ],
-  "last_updated": "2026-12-23T05:53:21.890102"
+  "last_updated": "2026-12-23T15:43:40.328426"
 }
