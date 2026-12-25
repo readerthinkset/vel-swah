@@ -28335,7 +28335,28 @@
       "transliteration": "Mjusi ana-kimbia chini ya ma-we.",
       "category": "Nature",
       "generated_at": "2026-12-25T05:51:41.547860"
+    },
+    {
+      "english": "Hello, karibu sana, habari?",
+      "swahili": "Habari? Karibu sana.",
+      "transliteration": "Ha-baa-ri? Ka-roo-bo-sa-na.",
+      "category": "Greetings",
+      "generated_at": "2026-12-25T15:39:33.028337"
+    },
+    {
+      "english": "Welcome, karibu, kaa tu pamoja.",
+      "swahili": "Karibu, kaa tu pamoja.",
+      "transliteration": "Ka-roo-bo, kaa tu pa-mo-ja.",
+      "category": "Greetings",
+      "generated_at": "2026-12-25T15:39:33.028354"
+    },
+    {
+      "english": "Good morning, siku njema mbele.",
+      "swahili": "Asubuhi njema, siku njema mbele.",
+      "transliteration": "A-su-buhi n-je-ma, si-ku n-je-ma mbele.",
+      "category": "Greetings",
+      "generated_at": "2026-12-25T15:39:33.028355"
     }
   ],
-  "last_updated": "2026-12-25T05:51:41.547862"
+  "last_updated": "2026-12-25T15:39:33.028357"
 }
