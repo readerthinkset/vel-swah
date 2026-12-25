@@ -28314,7 +28314,28 @@
       "transliteration": "Acha, akili ipumzike.",
       "category": "Wisdom",
       "generated_at": "2026-12-24T21:17:46.691690"
+    },
+    {
+      "english": "The rain drums on the tin roof.",
+      "swahili": "Mvua inagonga paa la bati.",
+      "transliteration": "Mvu-a inga-gonga paa la bati.",
+      "category": "Nature",
+      "generated_at": "2026-12-25T05:51:41.547844"
+    },
+    {
+      "english": "Water trickles from the broken pipe.",
+      "swahili": "Maji yanadondoka kutoka bomba lililopasuka.",
+      "transliteration": "Ma-ji yan-a-dondoka ku-toka bom-ba lililo-pasuka.",
+      "category": "Nature",
+      "generated_at": "2026-12-25T05:51:41.547858"
+    },
+    {
+      "english": "A lizard darts under the rocks.",
+      "swahili": "Mjusi anakimbia chini ya mawe.",
+      "transliteration": "Mjusi ana-kimbia chini ya ma-we.",
+      "category": "Nature",
+      "generated_at": "2026-12-25T05:51:41.547860"
     }
   ],
-  "last_updated": "2026-12-24T21:17:46.691692"
+  "last_updated": "2026-12-25T05:51:41.547862"
 }
