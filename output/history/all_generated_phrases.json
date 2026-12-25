@@ -28356,7 +28356,28 @@
       "transliteration": "A-su-buhi n-je-ma, si-ku n-je-ma mbele.",
       "category": "Greetings",
       "generated_at": "2026-12-25T15:39:33.028355"
+    },
+    {
+      "english": "Good afternoon, karibu.",
+      "swahili": "Habari ya mchana, karibu.",
+      "transliteration": "HA-bari ya MCHA-na, KAH-ree-bu.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-25T21:18:30.499599"
+    },
+    {
+      "english": "I’m from Kenya, nice to meet you.",
+      "swahili": "Ninatoka Kenya, nafurahi kukuona.",
+      "transliteration": "Nina-to-ka KE-ni-a, na-Fu-ra-hi ku-ku-o-na.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-25T21:18:30.499612"
+    },
+    {
+      "english": "Where do you live, roughly?",
+      "swahili": "Unaishi wapi, karibu hapa?",
+      "transliteration": "U-na-ee-shee wa-pee, ka-RI-bu ha-pa?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-25T21:18:30.499614"
     }
   ],
-  "last_updated": "2026-12-25T15:39:33.028357"
+  "last_updated": "2026-12-25T21:18:30.499616"
 }
