@@ -28419,7 +28419,28 @@
       "transliteration": "Urafiki mzuri unanipa furaha halisi.",
       "category": "Joy",
       "generated_at": "2026-12-26T14:52:01.270953"
+    },
+    {
+      "english": "Wishing you a warm, happy holiday.",
+      "swahili": "Nakutakia heri ya likizo yenye joto.",
+      "transliteration": "Na-kutakia he-ri ya li-ki-zo yenye jo-to.",
+      "category": "Holidays",
+      "generated_at": "2026-12-26T20:06:59.859046"
+    },
+    {
+      "english": "May your home be peaceful and bright.",
+      "swahili": "Nyumba yako iwe na amani na mwanga.",
+      "transliteration": "Nyum-b(a) ya-ko iwe na a-ma-ni na mwan-ga.",
+      "category": "Holidays",
+      "generated_at": "2026-12-26T20:06:59.859060"
+    },
+    {
+      "english": "Enjoy the season, take it easy.",
+      "swahili": "Furahia msimu huu, jipe muda.",
+      "transliteration": "Fu-ra-i-a mi-simu huu, ji-pe mu-da.",
+      "category": "Holidays",
+      "generated_at": "2026-12-26T20:06:59.859062"
     }
   ],
-  "last_updated": "2026-12-26T14:52:01.270955"
+  "last_updated": "2026-12-26T20:06:59.859066"
 }
