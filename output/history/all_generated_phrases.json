@@ -28524,7 +28524,28 @@
       "transliteration": "Fanya muhimu, hatua kwa hatua.",
       "category": "Positive Life",
       "generated_at": "2026-12-28T06:09:11.966423"
+    },
+    {
+      "english": "Help! I need you right now.",
+      "swahili": "Msaada! Nahitaj i sasa hivi.",
+      "transliteration": "Msaada! Nahitaji sasa hivi.",
+      "category": "Emergency",
+      "generated_at": "2026-12-28T18:55:55.902183"
+    },
+    {
+      "english": "I can’t breathe, please help me.",
+      "swahili": "Siwezi kupumua, tafadhali nisaidie.",
+      "transliteration": "Siwezi kupumua, tafadhali nisaidie.",
+      "category": "Emergency",
+      "generated_at": "2026-12-28T18:55:55.902198"
+    },
+    {
+      "english": "Is everyone okay? Someone answer!",
+      "swahili": "Kila mtu yuko sawa? Mtu ajibu!",
+      "transliteration": "Kila mtu yuko sawa? Mtu ajibu!",
+      "category": "Emergency",
+      "generated_at": "2026-12-28T18:55:55.902200"
     }
   ],
-  "last_updated": "2026-12-28T06:09:11.966426"
+  "last_updated": "2026-12-28T18:55:55.902202"
 }
