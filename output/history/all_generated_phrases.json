@@ -28545,7 +28545,28 @@
       "transliteration": "Kila mtu yuko sawa? Mtu ajibu!",
       "category": "Emergency",
       "generated_at": "2026-12-28T18:55:55.902200"
+    },
+    {
+      "english": "Wash your face, start the day fresh.",
+      "swahili": "Osha uso, anza siku ukiwa mpya.",
+      "transliteration": "Osha uso, anza siku ukiwa mpya.",
+      "category": "Health",
+      "generated_at": "2026-12-29T00:37:48.049198"
+    },
+    {
+      "english": "Brush your teeth, keep your mouth clean.",
+      "swahili": "Piga mswaki, usafi wa mdomo.",
+      "transliteration": "Piga mswaki, usafi wa mdomo.",
+      "category": "Health",
+      "generated_at": "2026-12-29T00:37:48.049214"
+    },
+    {
+      "english": "Take time to rest your eyes.",
+      "swahili": "Pumzisha macho kidogo, usichoke.",
+      "transliteration": "Pumzisha macho kidogo, usichoke.",
+      "category": "Health",
+      "generated_at": "2026-12-29T00:37:48.049216"
     }
   ],
-  "last_updated": "2026-12-28T18:55:55.902202"
+  "last_updated": "2026-12-29T00:37:48.049217"
 }
