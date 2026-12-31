@@ -28713,7 +28713,28 @@
       "transliteration": "Inua kichwa, tafadhali.",
       "category": "Hope",
       "generated_at": "2026-12-31T06:06:09.293870"
+    },
+    {
+      "english": "The beat is keeping time right now.",
+      "swahili": "Mpigo unaweka muda sasa hivi.",
+      "transliteration": "M-pi-go una-weka mu-da sa-za-hi-vi.",
+      "category": "Music",
+      "generated_at": "2026-12-31T16:19:04.391664"
+    },
+    {
+      "english": "Clap along, it feels really good.",
+      "swahili": "Piga makofi pamoja, inafurahisha sana.",
+      "transliteration": "Pi-ga ma-ko-fi pa-mo-ja, i-na-fu-ra-hi-sha sa-na.",
+      "category": "Music",
+      "generated_at": "2026-12-31T16:19:04.391680"
+    },
+    {
+      "english": "My favorite part starts right here.",
+      "swahili": "Sehemu ninayoipenda inaanza hapa.",
+      "transliteration": "Se-hemu ni-na-yo-i-pendai-na-anza ha-pa.",
+      "category": "Music",
+      "generated_at": "2026-12-31T16:19:04.391682"
     }
   ],
-  "last_updated": "2026-12-31T06:06:09.293871"
+  "last_updated": "2026-12-31T16:19:04.391685"
 }
