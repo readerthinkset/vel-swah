@@ -28797,7 +28797,28 @@
       "transliteration": "U-LI-za kwa a-Da-bu, ha-la-fu si-ki-li-za kwa ma-ki-ni.",
       "category": "Growth",
       "generated_at": "2027-01-01T16:36:01.593631"
+    },
+    {
+      "english": "Where is the nearest ATM, please?",
+      "swahili": "Tafadhali, ATM ya karibu iko wapi?",
+      "transliteration": "Tafadhali, ATM ya karibu iko wapi?",
+      "category": "Travel",
+      "generated_at": "2027-01-01T22:39:05.932450"
+    },
+    {
+      "english": "Can I see the menu, please?",
+      "swahili": "Naomba nione menyu, tafadhali.",
+      "transliteration": "Naomba nione menyu, tafadhali.",
+      "category": "Travel",
+      "generated_at": "2027-01-01T22:39:05.932468"
+    },
+    {
+      "english": "What’s the most popular dish here?",
+      "swahili": "Hii hapa sahani maarufu ni ipi?",
+      "transliteration": "Hii hapa sahani maarufu ni ipi?",
+      "category": "Travel",
+      "generated_at": "2027-01-01T22:39:05.932470"
     }
   ],
-  "last_updated": "2027-01-01T16:36:01.593633"
+  "last_updated": "2027-01-01T22:39:05.932471"
 }
