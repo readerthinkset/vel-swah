@@ -28839,7 +28839,28 @@
       "transliteration": "Naweza kuona bei zilizopo hapa?",
       "category": "Shopping",
       "generated_at": "2027-01-02T05:57:25.014998"
+    },
+    {
+      "english": "Let’s try again, the signal is weak.",
+      "swahili": "Tujaribu tena, ishara ni dhaifu.",
+      "transliteration": "Tu-jaribu tena, ishara ni dhaifu.",
+      "category": "Technology",
+      "generated_at": "2027-01-02T15:17:20.595767"
+    },
+    {
+      "english": "That link isn’t working right now.",
+      "swahili": "Kiungo hicho hakifanyi kazi sasa hivi.",
+      "transliteration": "Kiungo hicho hakifanyi kazi sasa hivi.",
+      "category": "Technology",
+      "generated_at": "2027-01-02T15:17:20.595786"
+    },
+    {
+      "english": "Your hotspot is on, please check.",
+      "swahili": "Hotspoti yako imewashwa, tafadhali angalia.",
+      "transliteration": "Hotspoti yako imewashwa, tafadhali angalia.",
+      "category": "Technology",
+      "generated_at": "2027-01-02T15:17:20.595788"
     }
   ],
-  "last_updated": "2027-01-02T05:57:25.015000"
+  "last_updated": "2027-01-02T15:17:20.595789"
 }
