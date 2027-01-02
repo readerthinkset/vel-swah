@@ -28818,7 +28818,28 @@
       "transliteration": "Hii hapa sahani maarufu ni ipi?",
       "category": "Travel",
       "generated_at": "2027-01-01T22:39:05.932470"
+    },
+    {
+      "english": "I like this color, do you have more?",
+      "swahili": "Nimependezwa na rangi hii, mna zaidi?",
+      "transliteration": "Nimependezwa na rangi hii, mna zaidi?",
+      "category": "Shopping",
+      "generated_at": "2027-01-02T05:57:25.014983"
+    },
+    {
+      "english": "Is there a discount for this item?",
+      "swahili": "Kuna punguzo kwenye bidhaa hii?",
+      "transliteration": "Kuna punguzo kwenye bidhaa hii?",
+      "category": "Shopping",
+      "generated_at": "2027-01-02T05:57:25.014996"
+    },
+    {
+      "english": "Could I see the price list here?",
+      "swahili": "Naweza kuona bei zilizopo hapa?",
+      "transliteration": "Naweza kuona bei zilizopo hapa?",
+      "category": "Shopping",
+      "generated_at": "2027-01-02T05:57:25.014998"
     }
   ],
-  "last_updated": "2027-01-01T22:39:05.932471"
+  "last_updated": "2027-01-02T05:57:25.015000"
 }
